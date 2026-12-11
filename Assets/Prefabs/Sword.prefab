@@ -106,9 +106,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e0adf73b805a864ba17f816057d478f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwordLogic
-  degreesToRotate: 300
-  lifeTime: 3
-  damage: 35
+  degreesToRotate: 360
+  lifeTime: 0.5
+  damage: 20
   knockbackStrength: 1
 --- !u!50 &8968410204525338567
 Rigidbody2D:

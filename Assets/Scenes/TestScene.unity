@@ -969,7 +969,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwordManager
   childPrefab: {fileID: 2756657003933254109, guid: bd56e0da8ea56624ab70209b8830a8ce, type: 3}
-  cooldown: 3
+  cooldown: 5
 --- !u!1 &609074746
 GameObject:
   m_ObjectHideFlags: 0
@@ -1791,7 +1791,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BowManager
   childPrefab: {fileID: 4393385648236808737, guid: cc5a55a591cb69d4495ea44e5ee188e1, type: 3}
-  cooldown: 0.5
+  cooldown: 1
 --- !u!1 &1152279153
 GameObject:
   m_ObjectHideFlags: 0
@@ -1988,7 +1988,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChakramManager
   childPrefab: {fileID: 5938889423167267862, guid: e290860fe8b64694cae8964cb4a8fb70, type: 3}
-  cooldown: 3
+  cooldown: 2
 --- !u!1 &1254679430
 GameObject:
   m_ObjectHideFlags: 0

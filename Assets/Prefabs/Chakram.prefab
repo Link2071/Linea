@@ -109,8 +109,8 @@ MonoBehaviour:
   degreesToRotate: 500
   moveSpeed: 5
   lifeTime: 2
-  damage: 20
-  damageInterval: 1
+  damage: 5
+  damageInterval: 0.5
   knockbackStrength: 8
   distance: 4
 --- !u!50 &-7649576044756652723

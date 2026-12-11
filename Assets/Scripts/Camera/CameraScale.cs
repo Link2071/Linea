@@ -5,7 +5,7 @@ using UnityEngine;
 public class CameraScale : MonoBehaviour
 {
     [SerializeField] private CinemachineCamera mainCamera;
-    private float defCameraSize = 5 * (1920f / 1080f);
+    private float defCameraSize => (-2.25f * aspectRatio + 9f) * aspectRatio;
     private float aspectRatio => (float)Screen.width / (float)Screen.height;
     void Update()
     {

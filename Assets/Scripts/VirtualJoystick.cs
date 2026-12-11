@@ -22,7 +22,7 @@ public class VirtualJoystick : OnScreenControl, IPointerDownHandler, IDragHandle
     public void OnDrag(PointerEventData pointerEventData)
     {
         if (_pointerId == 0) return;
-        Vector2 joystickPosition = (pointerEventData.position - _joystickOrigin) / 600;
+        Vector2 joystickPosition = (pointerEventData.position - _joystickOrigin) / (Screen.width / 5);
         joystickPosition = Vector2.ClampMagnitude(joystickPosition, 1.0f);
         SendValueToControl(joystickPosition);
     }

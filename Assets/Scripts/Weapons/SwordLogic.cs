@@ -17,12 +17,7 @@ public class SwordLogic : MonoBehaviour
 
     public void SetStart(bool clockwise)
     {
-        if (clockwise)
-        {
-            _rotatingClockwise = true;
-            transform.rotation = Quaternion.Euler(0, 0, -45);
-        }
-        else transform.rotation = Quaternion.Euler(0, 0, 45);
+        _rotatingClockwise = clockwise;
     }
     void Update()
     {

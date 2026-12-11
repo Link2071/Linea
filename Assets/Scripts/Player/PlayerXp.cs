@@ -3,8 +3,8 @@ using UnityEngine;
 public class PlayerXp : MonoBehaviour
 {
     public static PlayerXp instance { get; private set; }
-    [SerializeField] private int currentXp;
-    [SerializeField] private int maxXp;
+    public int currentXp;
+    public int maxXp;
     public int currentLvl;
     public float lvlCompletionPercent;
 
